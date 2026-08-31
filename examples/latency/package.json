@@ -2,10 +2,10 @@
   "name": "eio-latency",
   "version": "0.1.0",
   "dependencies": {
-    "express": "3.3.5",
+    "express": "4.22.0",
     "enchilada": "0.7.1",
-    "engine.io": "1.2.2",
-    "engine.io-client": "1.2.2",
+    "engine.io": "3.6.1",
+    "engine.io-client": "1.6.9",
     "smoothie": "1.19.0"
   }
 }
